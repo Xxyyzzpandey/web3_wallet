@@ -13,15 +13,19 @@ import { clusterApiUrl } from '@solana/web3.js';
 // Default styles that can be overridden by your app
 import '@solana/wallet-adapter-react-ui/styles.css';
 
+import { Airdrop } from './components/airdrop';
 
 function App() {
   
   return (
    <>
-    <ConnectionProvider endpoint={"https://api.devnet.solana.com"}>
-            <WalletProvider wallets={[]} autoConnect>
+    <ConnectionProvider endpoint={"https://solana-devnet.g.alchemy.com/v2/qXacKLXPyxho8Oi0ng879"}>
+            <WalletProvider wallets={[]} >
                 <WalletModalProvider>
+                  <WalletMultiButton/>
+                  <WalletDisconnectButton/>
                     <div>hi there </div>
+                    <Airdrop/>
                 </WalletModalProvider>
             </WalletProvider>
         </ConnectionProvider>
