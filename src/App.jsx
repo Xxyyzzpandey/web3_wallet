@@ -14,6 +14,8 @@ import { clusterApiUrl } from '@solana/web3.js';
 import '@solana/wallet-adapter-react-ui/styles.css';
 
 import { Airdrop } from './components/airdrop';
+import { ShowBalance } from './components/showBalance';
+import { SignMessage } from './components/signMessage';
 
 function App() {
   
@@ -25,7 +27,9 @@ function App() {
                   <WalletMultiButton/>
                   <WalletDisconnectButton/>
                     <div>hi there </div>
-                    <Airdrop/>
+                    {/* <Airdrop/> */}
+                    {/* <ShowBalance/> */}
+                    <SignMessage/>
                 </WalletModalProvider>
             </WalletProvider>
         </ConnectionProvider>
